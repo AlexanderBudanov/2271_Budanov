@@ -13,9 +13,17 @@ void foo(){
     std::cout << "Static " << &S1[0] << ' ' << &S1[127] << ' ' << &S2[0] << ' ' << &S2[127] << std::endl;
     std::cout << "Local " << &L1[0] << ' ' << &L1[127] << ' ' << &L2[0] << ' ' << &L2[127] << std::endl;
     std::cout << "Heap " << &H1[0] << ' ' << &H1[127] << ' ' << &H2[0] << ' ' << &H2[127] << std::endl;
+
+    G1[0]++;
+    s1[0]++;
+    L1[0]++;
+    H1[0]++;
+    std::cout << G1[0] << ' ' << s1[0] << ' ' << L1[0] << ' '<< H1[0] << std::endl;
 }
 
 int main() {
+    foo();
+    foo();
     foo();
     return 0;
 }
