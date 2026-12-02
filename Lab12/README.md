@@ -151,6 +151,23 @@ private :
 
 *Напишите программу для проверки работы методов.*
 
+**Ответ:**
+```
+class Point:
+    def __init__(self, x, y):
+        self.x = x
+        self.y =y
+    def __str__(self):
+        return '(' + str(self.x) + '; ' + str(self.y) + ')'
+
+a = Point(10, -3)
+b = Point(5, 6)
+print('A = ', a)
+print('B = ', b)
+```
+
+![7](7.png)
+
 ### Задание 8 **(2)**
 
 *Напишите программу на Python в которой будет определяться класс*
