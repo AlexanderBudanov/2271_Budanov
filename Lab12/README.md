@@ -10,8 +10,43 @@
 использованием* **sizeof**.
 
 **Ответ:**
+```
+#include <iostream>
+#include "box.hpp"
+
+int main() {
+    box a(10, 8, 5);
+    std::cout << "box volume = " << a.volume() << std::endl;
+    std::cout << "box surface = " << a.surface() << std::endl;
+    std::cout << "object size = " << sizeof(a) << std::endl;
+    return 0;
+}
+```
+
+```
+class box {
+private:
+    double length;
+    double width;
+    double height;
+public:
+    box(double l, double w, double h) :
+        length(l), width(w), height(h) {
+    }
+    double volume();
+    double surface();
+};
+
+double box::volume() {
+    return length*width*height;
+}
+double box::surface() {
+    return height*width*2+length*width*2+length*height*2;
+}
+```
 Размер объекта 24 байта (3 поля по 8 байт)
-![1](1.png)
+
+![1](1_1.png)
 
 ### Задание 2 **(2)**
 
