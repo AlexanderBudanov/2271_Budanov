@@ -162,11 +162,15 @@ class Point:
 
 a = Point(10, -3)
 b = Point(5, 6)
+print(a.__dict__)
+print(b.__dict__)
+print(a.__class__)
+print(b.__class__)
 print('A = ', a)
 print('B = ', b)
 ```
 
-![7](7.png)
+![7](7_1.png)
 
 ### Задание 8 **(2)**
 
